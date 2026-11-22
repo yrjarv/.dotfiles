@@ -14,7 +14,7 @@ alias tree='ll -L=10'
 alias cat='bat --style=plain --paging=always'
 alias codecat='bat --style=plain -n'
 eval $(thefuck --alias fuck)
-eval $(thefuck --alias faen)
+eval $(thefuck --alias f)
 
 # Use bat as man pager
 export MANPAGER="sh -c 'col -bx | bat -l man -p'"
