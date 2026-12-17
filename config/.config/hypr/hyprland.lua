@@ -6,6 +6,20 @@ hl.monitor({ -- Local monitor
     scale = 1
 })
 
+--- KLP
+hl.monitor({
+    output = "DVI-I-2",
+    mode = "preferred",
+    position = "960x-1080",
+    scale = "1"
+})
+hl.monitor({
+    output = "DVI-I-1",
+    mode = "preferred",
+    position = "-960x-1080",
+    scale = "1"
+})
+
 --- Fallback
 hl.monitor({
     output = "",
@@ -13,8 +27,6 @@ hl.monitor({
     position = "auto-center-up",
     scale = 1
 })
-
-
 
 -- Autostart
 hl.on("hyprland.start", function()
